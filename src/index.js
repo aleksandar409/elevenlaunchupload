@@ -15,12 +15,12 @@ const app = express();
 
 dotenv.config();
 
-app.use(cors({ origin: "https://blaicap.shop", methods: "GET,HEAD,PUT,PATCH,POST,DELETE" }));
+app.use(cors({ origin: "https://launcheleven.com", methods: "GET,HEAD,PUT,PATCH,POST,DELETE" }));
 app.use(express.json());
 app.use(fileUpload({ createParentPath: true }));
 
 app.options("*", cors({
-    origin: "https://blaicap.shop",
+    origin: "https://launcheleven.com",
     methods: "GET,HEAD,PUT,PATCH,POST,DELETE"
 }));
 

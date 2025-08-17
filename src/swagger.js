@@ -16,7 +16,7 @@ const options = {
         },
         servers: [
             {
-                url: "https://uploads.blaicap.shop/",
+                url: "https://uploads.launcheleven.com/",
                 description: "Live server"
             },
         ]
